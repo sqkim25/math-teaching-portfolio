@@ -2,7 +2,7 @@
 
 At College Bound Academy in Leonia, I directed the tutoring program and taught mathematics through AP Calculus. Here is a lesson I would use when a student can add the numbers in a word problem but is unsure which people they have counted twice.
 
-**[Open the one-page student practice sheet (PDF)](assets/counting-once.pdf)**
+**[Open the one-page student practice sheet (PDF)](https://cdn.jsdelivr.net/gh/sqkim25/math-teaching-portfolio@main/assets/counting-once.pdf)**
 
 ## A five-minute lesson on overlapping groups
 
